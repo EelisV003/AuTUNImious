@@ -147,6 +147,12 @@ main:not(:has(.page:target:not(#home))) { width: 100%; }
 .team-roster strong, .team-roster span { display: block; }
 .team-roster span { margin-top: .2rem; color: var(--accent); }
 .contact-channel { font-size: 1.2rem; letter-spacing: normal; }
+footer .footer-content { display: flex; justify-content: space-between; gap: .45rem 1.5rem; flex-wrap: wrap; }
+footer a { color: #F3F5FC; text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+@media (max-width: 600px) {
+  footer .footer-content { flex-direction: column; align-items: center; text-align: center; }
+}
 </style>
 </head>
 <body>
@@ -205,14 +211,14 @@ main:not(:has(.page:target:not(#home))) { width: 100%; }
 </div>
 <div class="page" id="team">
 <section aria-labelledby="team-title">
-<div><h1 id="team-title">Meet the <span>team.</span></h1><p>Five Tampere University students working on autonomous driving in Hervanta, with guidance from their mentor Eetu Airaksinen, who teaches at Tampere University.</p></div>
+<div><h1 id="team-title">Meet the <span>team.</span></h1><p>Five Tampere University students working on autonomous driving in Hervanta</p></div>
 <ul class="cards team-roster" role="list">
 <li class="card"><strong>Sofia Nylund</strong><span>Team leader</span></li>
 <li class="card"><strong>Jimi Miettunen</strong></li>
 <li class="card"><strong>Eelis Viskari</strong></li>
 <li class="card"><strong>Aatu Voutilainen</strong></li>
 <li class="card"><strong>Mika Kuittinen</strong></li>
-<li class="card"><strong>Eetu Airaksinen</strong><span>Mentor · Teacher at Tampere University</span></li>
+<li class="card"><strong>Eetu Airaksinen</strong><span>Mentor</span></li>
 </ul>
 </section>
 </div>
@@ -227,7 +233,12 @@ main:not(:has(.page:target:not(#home))) { width: 100%; }
 </section>
 </div>
 </main>
-<footer><div class="wrap">AuTUNImous · Bosch Future Mobility Challenge website concept</div></footer>
+<footer>
+  <div class="wrap footer-content">
+    <span>© 2026 AuTUNImous</span>
+    <span>Bosch Future Mobility Challenge · <a href="https://github.com/EelisV003/AuTUNImious">GitHub</a></span>
+  </div>
+</footer>
 <script>
 const menu = [...document.querySelectorAll('nav a')];
 function updateActivePage() {
