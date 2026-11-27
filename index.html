@@ -108,6 +108,12 @@ main:not(:has(.page:target:not(#home))) { width: 100%; }
   .hero-photo::after { background: linear-gradient(180deg, var(--bg), transparent 24%); }
 }
 .page[hidden] { display: none; }
+.home-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin-top:1.5rem; }
+.home-links a { display:block; padding:1.25rem; border:1px solid var(--line); border-radius:1rem; background:var(--panel); text-decoration:none; }
+.home-links a:hover { border-color:var(--accent); }
+.home-links strong { display:block; color:var(--accent); margin-bottom:.3rem; }
+.home-links span { color:var(--muted); }
+@media (max-width:720px) { .home-links { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -126,6 +132,16 @@ main:not(:has(.page:target:not(#home))) { width: 100%; }
 <a class="cta" href="#project">Explore the project</a>
 </div>
 </section>
+<section class="wrap home-intro" aria-labelledby="intro-title">
+<h2 id="intro-title">Meet AuTUNImous</h2>
+<p>We’re a Tampere University student team developing autonomous driving software for a 1:10-scale car.</p>
+<div class="home-links">
+<a href="#project"><strong>Project</strong><span>How the car works and what we’re testing.</span></a>
+<a href="#team"><strong>Team</strong><span>Meet the people behind AuTUNImous.</span></a>
+<a href="#contact"><strong>Contact</strong><span>Get in touch with the team.</span></a>
+</div>
+</section>
+</div>
 </div>
 <div class="page" id="project">
 <section id="car">
