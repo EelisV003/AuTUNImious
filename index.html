@@ -143,6 +143,9 @@ main:not(:has(.page:target:not(#home))) { width: 100%; }
   .hero-copy .cta { padding: .65rem 1rem; }
   .hero-photo img { object-position: center; }
 }
+.team-roster { list-style: none; padding: 0; }
+.team-roster strong, .team-roster span { display: block; }
+.team-roster span { margin-top: .2rem; color: var(--accent); }
 </style>
 </head>
 <body>
@@ -200,9 +203,16 @@ main:not(:has(.page:target:not(#home))) { width: 100%; }
 </section>
 </div>
 <div class="page" id="team">
-<section class="split">
-<div><h1>Meet the <span>team.</span></h1><p>Students at Tampere University working together on autonomous driving in Hervanta.</p></div>
-<div class="card"><h3>Areas of work</h3><p>Computer vision, vehicle control, simulation, and hardware integration.</p></div>
+<section aria-labelledby="team-title">
+<div><h1 id="team-title">Meet the <span>team.</span></h1><p>Students at Tampere University working together on autonomous driving in Hervanta.</p></div>
+<ul class="cards team-roster" role="list">
+<li class="card"><strong>Sofia Nylund</strong><span>Team leader</span></li>
+<li class="card"><strong>Jimi Miettunen</strong></li>
+<li class="card"><strong>Eelis Viskari</strong></li>
+<li class="card"><strong>Aatu Voutilainen</strong></li>
+<li class="card"><strong>Mika Kuittinen</strong></li>
+<li class="card"><strong>Eetu Airaksinen</strong><span>Mentor</span></li>
+</ul>
 </section>
 </div>
 <div class="page" id="contact">
