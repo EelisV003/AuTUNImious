@@ -153,6 +153,14 @@ footer a:hover { text-decoration: underline; }
 @media (max-width: 600px) {
   footer .footer-content { flex-direction: column; align-items: center; text-align: center; }
 }
+footer .footer-info { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.35rem; padding-bottom: 1.5rem; margin-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
+footer .footer-info section { padding: 0; border: 0; }
+.footer-info h2 { font-size: 1rem; letter-spacing: 0; color: #F3F5FC; margin: 0 0 .45rem; }
+.footer-info p { margin: 0; }
+@media (max-width: 600px) {
+  footer .footer-info { grid-template-columns: 1fr; text-align: center; }
+  .footer-info p { margin-inline: auto; }
+}
 </style>
 </head>
 <body>
@@ -221,6 +229,20 @@ footer a:hover { text-decoration: underline; }
 </div>
 </main>
 <footer>
+  <div class="wrap footer-info">
+    <section aria-labelledby="footer-location">
+      <h2 id="footer-location">Location</h2>
+      <p>Hervanta Campus</p>
+    </section>
+    <section aria-labelledby="footer-follow">
+      <h2 id="footer-follow">Follow us</h2>
+      <p>Coming soon</p>
+    </section>
+    <section aria-labelledby="footer-contact">
+      <h2 id="footer-contact">Contact</h2>
+      <p>Team email coming soon</p>
+    </section>
+  </div>
   <div class="wrap footer-content">
     <span>© 2026 AuTUNImous</span>
     <span>Bosch Future Mobility Challenge · <a href="https://github.com/EelisV003/AuTUNImious">GitHub</a></span>
