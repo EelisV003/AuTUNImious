@@ -110,9 +110,10 @@ main:not(:has(.page:target:not(#home))) { width: 100%; }
 .page[hidden] { display: none; }
 .home-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin-top:1.5rem; }
 .home-links a { display:block; padding:1.25rem; border:1px solid var(--line); border-radius:1rem; background:var(--panel); text-decoration:none; }
-.home-links a:hover { border-color:var(--accent); }
-.home-links strong { display:block; color:var(--accent); margin-bottom:.3rem; }
-.home-links span { color:var(--muted); }
+.home-links a:hover, .home-links a:focus-visible { border-color:var(--accent); background:#211b3b; }
+.home-links a:active { background:#2b2248; }
+.home-links strong { display:inline-flex; align-items:center; min-height:44px; padding:.35rem .85rem; border-radius:.55rem; background:var(--accent); color:var(--bg); margin-bottom:.55rem; }
+.home-links span { display:block; color:var(--muted); }
 @media (max-width:720px) { .home-links { grid-template-columns:1fr; } }
 
 @media (max-width: 760px) {
