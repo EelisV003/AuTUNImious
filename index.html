@@ -108,13 +108,6 @@ main:not(:has(.page:target:not(#home))) { width: 100%; }
   .hero-photo::after { background: linear-gradient(180deg, var(--bg), transparent 24%); }
 }
 .page[hidden] { display: none; }
-.home-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin-top:1.5rem; }
-.home-links a { display:block; padding:1.25rem; border:1px solid var(--line); border-radius:1rem; background:var(--panel); text-decoration:none; }
-.home-links a:hover, .home-links a:focus-visible { border-color:var(--accent); background:#211b3b; }
-.home-links a:active { background:#2b2248; }
-.home-links strong { display:inline-flex; align-items:center; min-height:44px; padding:.35rem .85rem; border-radius:.55rem; background:var(--accent); color:var(--bg); margin-bottom:.55rem; }
-.home-links span { display:block; color:var(--muted); }
-@media (max-width:720px) { .home-links { grid-template-columns:1fr; } }
 
 @media (max-width: 760px) {
   header .wrap {
@@ -170,15 +163,6 @@ footer a:hover { text-decoration: underline; }
 <h1 id="hero-title">Bosch Future<br><span>Mobility Challenge</span></h1>
 <p>Tampere University team</p>
 <a class="cta" href="#project">Explore the project</a>
-</div>
-</section>
-<section class="wrap home-intro" aria-labelledby="intro-title">
-<h2 id="intro-title">Meet AuTUNImous</h2>
-<p>We’re a Tampere University student team developing autonomous driving software for a 1:10-scale car.</p>
-<div class="home-links">
-<a href="#project"><strong>Project</strong><span>How the car works and what we’re testing.</span></a>
-<a href="#team"><strong>Team</strong><span>Meet the people behind AuTUNImous.</span></a>
-<a href="#contact"><strong>Contact</strong><span>Get in touch with the team.</span></a>
 </div>
 </section>
 <section class="wrap" aria-labelledby="sponsors-title">
